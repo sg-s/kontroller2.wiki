@@ -4,6 +4,7 @@
 `functionName`
 `function`
 `variable_`
+`stucture.FieldName`
 
 # Functions 
 ### [changeSliderBounds.m](https://github.com/sg-s/kontroller2/blob/master/changeSliderBounds.m)
