@@ -3,7 +3,7 @@
 `long_variable_name`
 `functionName`
 `function`
-`variable`
+`variable_`
 
 # Functions 
 ### [changeSliderBounds.m](https://github.com/sg-s/kontroller2/blob/master/changeSliderBounds.m)
