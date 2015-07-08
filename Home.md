@@ -1,4 +1,4 @@
 # Contents
 
-* [Variable and function names](Variable and Function Names)
+* [Variable and function names]
 * File System
