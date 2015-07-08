@@ -7,7 +7,7 @@
 
 # Functions 
 
-### [changeSliderBounds.m](https://github.com/sg-s/kontroller2/blob/master/ChangeSliderBounds.m)
+### [changeSliderBounds.m](https://github.com/sg-s/kontroller2/blob/master/changeSliderBounds.m)
 
 
 ### [configureInputChannels.m](https://github.com/sg-s/kontroller2/blob/master/configureInputChannels.m)
