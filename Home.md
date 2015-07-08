@@ -1,4 +1,4 @@
 # Contents
 
-* List of all variable and function names
+* Variable and function names
 * File System
